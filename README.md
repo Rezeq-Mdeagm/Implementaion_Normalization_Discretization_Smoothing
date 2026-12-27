@@ -22,3 +22,10 @@ Smoothing algorithms :
 3) Exponential Moving Average
 4) Smoothing by bin boundary
 5) Smoothing by bin mean
+
+
+## Example
+
+The three moving averages from the notebook, applied to its sample data:
+
+![Line chart of simple, weighted and exponential moving averages](docs/images/smoothing.png)
